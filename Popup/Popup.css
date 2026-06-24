@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.container{
+    background: linear-gradient(135deg, rgb(253, 118, 8), rgb(106, 255, 86));
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+}
+.container .display-pop{
+    background: white;
+    width: 100%;
+    max-width: 300px;
+    position: relative;
+    margin: 200px auto 0;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 15px;
+}
+.container .display-pop h1{
+    color:black;
+    font-size:25px;
+    font-weight: 600;
+}
+.container .display-pop button{
+    background: rgb(8, 173, 8);
+    padding: 10px 40px;
+    border-radius: 25px;
+    margin-top: 20px;
+    outline: 0;
+    border: 3px solid rgb(8, 173, 8);
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+}
+.container .display-pop button:hover{
+    background: white;
+    color: rgb(8, 173, 8);
+    border:3px solid rgb(8, 173, 8);
+    font-weight: 700;
+}
+.container .popup{
+    background: white;
+    width: 100%;
+    max-width: 300px;
+    position: relative;
+    margin: -190px auto 0;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 15px;
+    visibility: hidden;
+}
+.container .showPopup{
+    visibility: visible;
+}
+.popup img{
+    width: 50px;
+}
+.popup p{
+    padding-top: 20px;
+}
+.popup button{
+    background: rgb(8, 173, 8);
+    border:3px solid rgb(8, 173, 8);
+    outline: 0;
+    padding: 10px 50px;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.popup button:hover{
+    background: white;
+    color: rgb(8, 173, 8);
+    border: 3px solid rgb(8, 173, 8);
+    font-size: 15px;
+    font-weight: 700;
+}

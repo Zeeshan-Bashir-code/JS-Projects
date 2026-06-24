@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-white text-gray-200 flex items-center justify-center">
+
+  <div class="bg-black px-6 py-4 rounded shadow-lg inline-block">
+
+    <div class="flex space-x-8 text-sm mb-4">
+
+      <!-- Centimeters -->
+      <div class="space-y-1">
+        <div class="text-gray-300">Centimeters</div>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="cm-m" class="accent-purple-400">
+          <span>To m</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="cm-in" class="accent-purple-400">
+          <span>To in</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="cm-ft" class="accent-purple-400">
+          <span>To ft</span>
+        </label>
+      </div>
+
+      <!-- Meters -->
+      <div class="space-y-1">
+        <div class="text-gray-300">Meters</div>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="m-cm" class="accent-purple-400">
+          <span>To cm</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="m-in" class="accent-purple-400">
+          <span>To in</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="m-ft" class="accent-purple-400">
+          <span>To ft</span>
+        </label>
+      </div>
+
+      <!-- Inches -->
+      <div class="space-y-1">
+        <div class="text-gray-300">Inches</div>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="in-m" class="accent-purple-400">
+          <span>To m</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="in-cm" class="accent-purple-400">
+          <span>To cm</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="in-ft" class="accent-purple-400">
+          <span>To ft</span>
+        </label>
+      </div>
+
+      <!-- Feet -->
+      <div class="space-y-1">
+        <div class="text-gray-300">Feet</div>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="ft-m" class="accent-purple-400">
+          <span>To m</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="ft-cm" class="accent-purple-400">
+          <span>To cm</span>
+        </label>
+        <label class="flex items-center space-x-1 text-xs">
+          <input type="radio" name="pair" value="ft-in" class="accent-purple-400">
+          <span>To in</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="flex items-center space-x-2">
+      <input id="valueInput" type="number" step="0.01" value="0.00" min="0"
+        class="w-32 bg-black border border-gray-500 text-gray-100 px-2 py-1 text-sm focus:outline-none focus:border-purple-400" />
+      <button id="convertBtn" class="px-3 py-1 text-xs bg-gray-700 text-white border border-gray-400 hover:bg-gray-600">
+        Enter
+      </button>
+      <button id="clearBtn" class="px-3 py-1 text-xs bg-gray-700 text-white border border-gray-400 hover:bg-gray-600">
+        Clear
+      </button>
+    </div>
+
+    <div id="result" class="mt-2 text-xs text-purple-300"></div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

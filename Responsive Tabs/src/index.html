@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+  <section class="max-w-6xl mx-auto px-6 py-16 font-mono">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-semibold text-gray-800">About</h2>
+      <p class="text-gray-500 mt-2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, aperiam!
+      </p>
+    </div>
+
+    <!-- Content -->
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+
+      <!-- Image -->
+      <div class="h-full">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Mountains"
+          class="rounded-lg w-full full object-cover shadow" />
+      </div>
+
+      <!-- Tabs Content -->
+      <div class="bg-white rounded-xl shadow h-full">
+
+        <!-- Tabs -->
+        <div class="flex">
+          <button class="tabBtn px-6 py-3 text-sm font-medium text-gray-800 bg-white flex-1 cursor-pointer border border-s-gray-800 active">
+            History
+          </button>
+          <button class="tabBtn px-6 py-3 text-sm font-medium text-gray-800 bg-gray-200 flex-1 cursor-pointer">
+            Vision
+          </button>
+          <button class="tabBtn px-6 py-3 text-sm font-medium text-gray-800 bg-gray-200 flex-1 cursor-pointer">
+            Goals
+          </button>
+        </div>
+
+
+        <div class="flex relative">
+
+          <div class="tabContent p-6 absolute active">
+            <h3 class="font-semibold text-gray-800 mb-3"> History</h3>
+            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusantium assumenda dolore, optio itaque ea magni nihil molestias dicta quis distinctio reprehenderit delectus, deleniti nesciunt tempora hic repellat pariatur suscipit ipsum quisquam soluta corporis. In autem delectus cum error accusantium voluptate?
+            </p>
+
+            <ul class="text-sm text-gray-700 space-y-1">
+              <li>• List item 1</li>
+              <li>• List item 2</li>
+              <li>• List item 3</li>
+            </ul>
+          </div>
+
+          <div class="tabContent p-6 absolute hidden">
+            <h3 class="font-semibold text-gray-800 mb-3">Vision</h3>
+            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+              Man bun PBR&B keytar copper mug prism, hell of helvetica.
+              Synth crucifix flannel echo park. Church-key listicle
+              polaroid put a bird on it chillwave palo santo enamel pin,
+              tattooed meggings franzen la croix cray.
+            </p>
+
+            <ul class="text-sm text-gray-700 space-y-1">
+              <li>• List item 1</li>
+              <li>• List item 2</li>
+              <li>• List item 3</li>
+            </ul>
+          </div>
+
+          <div class="tabContent p-6 absolute hidden">
+            <h3 class="font-semibold text-gray-800 mb-3">Goals</h3>
+            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, unde ipsa natus quae laborum praesentium repellat, facere autem cumque sit distinctio dolor aspernatur ullam nam perspiciatis quam officia temporibus velit?
+            </p>
+
+            <ul class="text-sm text-gray-700 space-y-1">
+              <li>• List item 1</li>
+              <li>• List item 2</li>
+              <li>• List item 3</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <script src="index.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="input.css">
+</head>
+
+<body class="m-0 p-0 font-mono box-border">
+
+  <div class="min-h-screen bg-blue-950 flex flex-col items-center text-white px-4">
+
+    <!-- Title -->
+    <h1 class="text-4xl font-bold mt-10 mb-6 uppercase">
+      Meal Finder
+    </h1>
+
+    <!-- Search Bar -->
+    <div class="flex items-center bg-white rounded-md overflow-hidden shadow-md w-full max-w-xl">
+      <input id="searchInput" type="text" placeholder="Search for meals"
+        class="flex-1 px-4 py-2 text-gray-700 outline-none" />
+
+      <!-- Search Button -->
+      <button id="searchBtn" class="bg-blue-600 px-4 py-2 hover:bg-blue-700 transition cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6 text-white">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+      </button>
+
+      <!-- Random Button -->
+      <button id="randomBtn" class="bg-gray-300 px-4 py-2 hover:bg-gray-400 transition text-black cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M7.5 21 3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Result Title -->
+    <h2 id="resultTitle" class="text-xl font-semibold mt-8 mb-6 hidden"></h2>
+
+    <!-- Meals -->
+    <div id="meals" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 pb-10"></div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

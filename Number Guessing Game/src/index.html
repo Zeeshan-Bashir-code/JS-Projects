@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="m-0 p-0 box-border bg-white">
+
+  <div class="min-h-screen flex items-start justify-center p-6">
+
+    <div class="w-full max-w-md text-center shadow-md rounded-md py-3 px-5 border border-gray-300">
+      <!-- Title -->
+      <h1 class="text-3xl font-medium text-gray-700 uppercase">Guessing Game</h1>
+
+      <!-- Subtitle -->
+      <p class="mt-2 text-sm text-gray-500">
+        Enter a guess from 1-100. Guess right to win a prize!
+      </p>
+
+      <!-- Input -->
+      <div class="mt-6">
+        <input id="userinput" type="number" placeholder="Enter a guess Number" min="1" max="100"
+          class="w-full rounded-sm border border-gray-300 px-4 py-3 text-center text-gray-700 placeholder-gray-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-blue-500" value="" required/>
+      </div>
+
+      <!-- Buttons -->
+      <div class="mt-4 flex items-center justify-center gap-3">
+
+        <button
+          class="rounded-sm border border-gray-300 bg-white px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 active:bg-gray-100 cursor-pointer" id="hintBtn">
+          Give a hint
+        </button>
+
+        <button
+          class="rounded-sm bg-blue-600 px-6 py-2 text-sm font-medium text-white shadow-sm hover:bg-blue-700 active:bg-blue-800 cursor-pointer uppercase" id="submitBtn">
+          Submit
+        </button>
+
+        <button
+          class="rounded-sm border border-gray-300 bg-white px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 active:bg-gray-100 cursor-pointer" id="startBtn">
+          Start Over!
+        </button>
+      </div>
+
+      <!-- Remaining guesses -->
+      <div class="mt-6">
+        <p class="text-sm text-gray-500">Remaining Guesses:</p>
+        <p class="mt-1 text-base text-gray-600" id="remainingGuesses">5</p>
+      </div>
+      
+    </div>
+  </div>
+
+
+  <script src="index.js"></script>
+
+</body>
+</html>

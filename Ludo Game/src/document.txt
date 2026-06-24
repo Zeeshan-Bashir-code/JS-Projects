@@ -1,0 +1,79 @@
+🧠 Ludo Game Code
+
+🎯 1. Board Structure
+MAIN_PATH → Defines full movement path (49 cells)
+Each cell = [row, col] on 15×15 grid
+Movement is clockwise loop
+
+🚩 2. Key Positions
+SPAWN → Starting index for each color
+HOME_ENTRY → Where piece enters home stretch
+homeEntrySteps(color) → Steps needed to reach entry
+
+🏁 3. Home System
+HOME_STRETCH → Final 6 cells per color
+Final destination → center [7,7]
+
+🛡️ 4. Safe Zones
+SAFE → Cells where pieces cannot be captured
+
+🎨 5. UI Config
+COLORS → Players
+FILL / BORDER → Piece styling
+YARD → Initial positions of pieces
+
+🎮 6. Game State (G)
+Each piece has:
+
+s = -1 → in yard
+0–51 → main path
+52–57 → home stretch
+
+Game tracks:
+
+turn, dice, rolled state, winner
+
+📍 7. Position Logic
+c2p() → Grid → screen position
+pieceXY() → Returns exact position of piece
+
+🎨 8. Rendering (SVG)
+buildSVG() → Creates pieces visually
+renderAll() → Updates positions
+setGlows() → Highlights movable pieces
+
+🧠 9. Movement Logic
+canMove() → Validates move
+doMove() → Executes movement
+checkCapture() → Sends opponent back to yard
+won() → Checks victory
+
+🔄 10. Turn System
+endTurn() → Switch player
+Extra turn if dice = 6
+
+🎲 11. Dice System
+onRollClick() → Rolls dice
+animDice() → Animation
+Auto-move if only one option
+
+🖱️ 12. Interaction
+onPieceClick() →
+Validate move
+Move piece
+Check win
+End turn
+
+✨ 13. Effects
+fxCapture() → Capture animation
+toast() → Messages
+showWinner() → Win popup
+
+🔄 14. Reset
+resetGame() → Restart everything
+
+🚀 15. Init Flow
+Create game state
+Build SVG
+Render pieces
+Start game

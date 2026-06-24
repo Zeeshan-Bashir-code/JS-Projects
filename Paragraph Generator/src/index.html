@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-200 min-h-screen flex items-center justify-center">
+
+  <div class="max-w-3xl w-full text-center px-6 flex flex-col justify-center items-center">
+    
+    <!-- Heading -->
+    <h1 class="text-3xl md:text-4xl font-semibold tracking-widest text-slate-800 uppercase mb-8">
+      Tired of Boring Lorem Ipsum?
+    </h1>
+
+      <button 
+        id="generate"
+        class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-2 rounded-md transition duration-200"
+      >
+        Generate
+      </button>
+    </div>
+
+    <!-- Output -->
+    <div id="output" class="text-slate-600 leading-relaxed space-y-4 text-sm md:text-base">
+    </div>
+
+  </div>
+
+<script>
+  const paragraphs = [
+    "Jelly sweet roll jelly beans biscuit pie macaroon chocolate donut.",
+    "Carrot cake caramels pie sweet apple pie tiramisu carrot cake.",
+    "Marzipan marshmallow croissant tootsie roll lollipop cupcake.",
+    "Cupcake lemon drops bear claw gummies jelly beans sugar plum.",
+    "Chocolate bar cake cookie gummies croissant dessert tart.",
+    "Macaroon dessert chocolate cake dragée pie brownie.",
+    "Sweet roll cotton candy icing pastry marshmallow pudding.",
+    "Brownie donut wafer candy cake chocolate bar."
+  ];
+
+  const btn = document.getElementById("generate");
+  const output = document.getElementById("output");
+
+  btn.addEventListener("click", () => {
+    // Clear previous text
+    output.innerHTML = "";
+
+    // Pick random paragraph
+    const randomIndex = Math.floor(Math.random() * paragraphs.length);
+
+    const p = document.createElement("p");
+    p.textContent = paragraphs[randomIndex];
+
+    output.appendChild(p);
+  });
+</script>
+
+
+</body>
+</html>

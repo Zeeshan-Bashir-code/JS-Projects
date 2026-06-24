@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="m-0 p-0 font-sans box-border mx-3">
+
+    <div class="bg-white outline-1 outline-gray-300 p-8 w-full md:w-xl  md:mx-auto  my-6 rounded-xl">
+      <p class="text-[25px] md:text-[30px] font-medium font-mono text-center mb-5">Register With Us</p>
+
+      <form  class="flex flex-col justify-center gap-4" id="form">
+        <div>
+          <label for="userName" class="text-gray-400 font-medium">UserName</label>
+          <input value="" type="text" name="userName" id="userName" class="outline-1 outline-gray-300 w-full py-2 px-3  rounded-[5px] my-1">
+          <p class=" text-[12px] text-red-600" id="userError"></p>
+        </div>
+
+        <div>
+          <label for="email" class="text-gray-400 font-medium">Email</label>
+          <input value="" type="email" name="email" id="email" class="outline-1 outline-gray-300 w-full py-2 px-3  rounded-[5px] my-1">
+          <p class=" text-[12px] text-red-600" id="emailError"></p>
+        </div>
+
+        <div>
+          <label for="password" class="text-gray-400 font-medium">Password</label>
+          <input value="" type="password" name="password" id="password" class="outline-1 outline-gray-300 w-full py-2 px-3  rounded-[5px] my-1">
+          <p class=" text-[12px] text-red-600" id="passwordError"></p>
+        </div>
+
+        <div>
+          <label for="confirmPassword" class="text-gray-400 font-medium">Confirm Password</label>
+          <input value="" type="password" name="confirmPassword" id="confirmPassword" class="outline-1 outline-gray-300 w-full py-2 px-3  rounded-[5px] my-1">
+          <p class=" text-[12px] text-red-600" id="confirmpasswordError"></p>
+        </div>
+
+        <div class="my-4">
+          <button type="submit" class="text-[16px] font-medium p-2 w-full text-white bg-blue-500 cursor-pointer rounded-[5px]" id="submitBtn">Submit</button>
+        </div>
+
+      </form>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

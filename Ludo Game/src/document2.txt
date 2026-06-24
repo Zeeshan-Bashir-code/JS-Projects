@@ -1,0 +1,189 @@
+🧠 1. Game Board Structure
+
+🔹 MAIN_PATH
+const MAIN_PATH = [...]
+This is the full path (track) of the Ludo board
+Each item = [row, col] on a 15×15 grid
+Total cells = 49 (looped path)
+
+👉 Example:
+
+[6,1] → [6,2] → ... → [0,7] → ...
+
+✔ Pieces move clockwise
+✔ This array defines where pieces go visually
+
+🔹 PATH_LEN
+const PATH_LEN = MAIN_PATH.length; // 49
+Total number of cells in the loop
+
+🎯 2. Spawn & Entry Points
+🔹 SPAWN
+const SPAWN = { red: 0, green: 12, yellow: 24, blue: 36 };
+Where each color starts on the path
+
+🔹 HOME_ENTRY
+const HOME_ENTRY = { red: 47, green: 11, yellow: 23, blue: 35 };
+The point where a piece leaves main path → enters home stretch
+
+🔹 homeEntrySteps()
+function homeEntrySteps(color) {
+  return (HOME_ENTRY[color] - SPAWN[color] + PATH_LEN) % PATH_LEN;
+}
+Calculates how many steps from spawn → entry
+Important for movement logic
+
+🏁 3. Home Stretch
+const HOME_STRETCH = { ... }
+Each color has 6 cells leading to center
+Example:
+red: [[7,1], [7,2], ..., [7,6]]
+
+✔ After reaching entry → piece moves here
+✔ Final goal = center [7,7]
+
+🛡️ 4. Safe Cells
+const SAFE = new Set([0, 8, 12, 20, 24, 33, 37, 45]);
+Pieces cannot be captured on these cells
+
+🎨 5. Colors & UI Config
+const COLORS = ['red','green','yellow','blue'];
+Game players
+const FILL = { red:'#ef4444', ... }
+const BORDER = { red:'#7f1d1d', ... }
+Used to style pieces
+
+🏠 6. Yard Positions
+const YARD = { red: [...], green: [...] }
+Where pieces sit before entering game
+Uses percentage positioning
+
+🎮 7. Game State
+let G;
+🔹 newGame()
+function newGame() {
+  return {
+    turn: 0,
+    rolled: false,
+    dice: 0,
+    winner: null,
+    pieces: { red: [...], green: [...] }
+  };
+}
+
+Each piece:
+
+{ s: -1 }
+🔸 Meaning of s:
+-1 → in yard
+0–51 → on main path
+52–57 → home stretch
+
+📍 8. Position Calculations
+🔹 Grid → Screen
+function c2p(row, col)
+Converts grid position → percentage coordinates
+🔹 pieceXY()
+function pieceXY(color, i)
+
+Determines where piece should be:
+
+Condition	Position
+-1	Yard
+0–51	MAIN_PATH
+>51	HOME_STRETCH
+End	Center
+
+🎨 9. SVG Rendering
+🔹 buildSVG()
+Creates SVG layer
+Draws 4 pieces per color
+Adds:
+circle (piece)
+shadow
+highlight
+Adds click handler:
+onPieceClick(color, i)
+🔹 renderAll()
+Updates positions of all pieces
+Moves them visually
+🔹 setGlows()
+Highlights movable pieces
+
+🧠 10. Game Logic
+🔹 canMove()
+
+Checks if move is valid:
+
+Rules:
+
+Yard → need 6
+Home stretch → cannot exceed limit
+Main path → can move normally or enter home
+🔹 doMove()
+
+Executes movement:
+
+Cases:
+
+Yard → spawn
+Home stretch → move forward
+Main path → move or enter home
+🔹 checkCapture()
+If enemy piece on same tile → send back to yard
+Except SAFE cells
+🔹 won()
+return all pieces finished
+
+🔄 11. Turn System
+🔹 endTurn()
+Switch player
+Reset dice
+
+🎲 12. Dice System
+🔹 onRollClick()
+Rolls dice
+Checks if move possible
+Auto-move if only 1 option
+🔹 animDice()
+Visual rolling animation
+
+🖱️ 13. Piece Click
+🔹 onPieceClick()
+
+Flow:
+
+Validate turn
+Check move
+Move piece
+Check win
+End turn
+
+✨ 14. Effects
+🔹 fxCapture()
+Explosion animation when capturing
+🔹 showWinner()
+Popup modal when someone wins
+🔹 toast()
+Small message popup
+
+🔄 15. Reset Game
+function resetGame()
+Resets everything
+Re-renders board
+
+🚀 16. Initialization
+G = newGame();
+buildSVG();
+renderAll();
+updateUI();
+Starts game
+
+🔥 In Simple Words
+This code does 5 main things:
+
+✅ 1. Defines board structure
+✅ 2. Tracks game state
+✅ 3. Controls movement logic
+✅ 4. Renders pieces with SVG
+✅ 5. Handles user interaction (dice + clicks)

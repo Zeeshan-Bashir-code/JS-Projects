@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="w-65 font-mono p-3 space-y-2">
+
+  <div class="flex flex-row items-center justify-between">
+    <h3 class="font-semibold text-[14px] text-gray-500">COLOR PICKER</h3>
+    <button
+      class="py-1 px-5 bg-black text-[14px] font-semibold uppercase rounded-[999px] text-white hover:cursor-pointer shadow-md transition-all hover:scale-105 duration-300"
+      id="pickerBtn">Pick color</button>
+
+    <input type="color" id="hiddenPicker" class="hidden">
+  </div>
+
+  <div class="w-full h-10 rounded-md border-2 border-gray-500" id="colorBox"></div>
+
+  <p id="hex"
+    class="h-10 rounded-md border-2 border-gray-500 flex justify-center items-center font-semibold text-[16px]"></p>
+
+  <script src="index.js"></script>
+
+</body>
+
+</html>

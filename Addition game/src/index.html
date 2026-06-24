@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-white min-h-screen flex justify-center items-center">
+
+  <div class="flex flex-col items-center justify-center bg-[#1e1e1e] py-5 px-8 rounded shadow-md space-y-3">
+
+    <h1 class="text-white text-4xl font-semibold flex items-center justify-center gap-2">
+      <p id="num1"></p><span id="operator">+</span><p id="num2"></p>
+    </h1>
+
+    <input id="userinput" type="number" min="0" class="w-72 bg-transparent border border-gray-600 rounded-md py-3 px-4 text-white text-center focus:outline-none focus:border-gray-400"/>
+
+    <button class="bg-gray-50 text-black font-semibold py-2 px-5 w-full cursor-pointer" id="btn">Add</button>
+
+    <p class="" id="answer"></p>
+
+  </div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>

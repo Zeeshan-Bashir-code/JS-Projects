@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+ /* helper classes using @apply */
+    .cell { @apply border border-slate-400 flex items-center justify-center; }
+    .cell-safe { @apply bg-white; }
+    .cell-red { @apply bg-red-600; }
+    .cell-blue { @apply bg-blue-600; }
+    .cell-yellow { @apply bg-yellow-300; }
+    .cell-green { @apply bg-green-600; }
+
+   
+    @keyframes pulse-ring {
+
+      0%,
+      100% {
+        filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.5));
+      }
+
+      50% {
+        filter: drop-shadow(0 0 7px rgba(255, 255, 255, 1));
+      }
+    }
+
+    .piece-glow {
+      animation: pulse-ring 0.9s ease-in-out infinite;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+    }

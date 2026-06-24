@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "colorPicker Extension",
+  "version": "1.0",
+  "description": "Basic Chrome color picker",
+  "action": {
+    "default_popup": "index.html"
+  }
+}

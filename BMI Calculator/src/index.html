@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-white font-mono text-black min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-sm md:max-w-md lg:max-w-lg">
+        <!-- Title -->
+        <h1 class="text-black text-center mb-4 md:mb-6 text-base md:text-xl lg:text-2xl font-medium">Body Mass Index Calculator</h1>
+        
+        <!-- Card -->
+        <div class="bg-white border border-black rounded-lg p-4 md:p-6 lg:p-8 shadow-sm">
+            <!-- Radio Buttons Row -->
+            <div class="flex flex-wrap justify-start gap-5 md:gap-4 mb-4 md:mb-6">
+                <label class="flex items-center space-x-2 cursor-pointer">
+                    <input type="radio" name="gender" value="female" class="w-4 h-4">
+                    <span class="text-xs md:text-sm">Female</span>
+                </label>
+                <label class="flex items-center space-x-2 cursor-pointer">
+                    <input type="radio" name="gender" value="male" class="w-4 h-4">
+                    <span class="text-xs md:text-sm">Male</span>
+                </label>
+            </div>
+            
+            <!-- Age Input Field -->
+            <div class="mb-4 md:mb-6">
+                <input 
+                    id="age"
+                    type="number" 
+                    placeholder="Age" 
+                    min="0"
+                    class="w-full bg-blue-100 border border-gray-300 rounded px-3 py-2 text-xs md:text-sm placeholder-gray-500 focus:outline-none focus:border-blue-400"
+                >
+            </div>
+            
+            <!-- Height and Weight Input Fields Row -->
+            <div class="flex flex-col sm:flex-row gap-3 md:gap-4 mb-4 md:mb-6">
+                <input 
+                    id="height"
+                    type="number" 
+                    placeholder="Height (CM)" 
+                    min="0"
+                    class="flex-1 bg-blue-100 border border-gray-300 rounded px-3 py-2 text-xs md:text-sm placeholder-gray-500 focus:outline-none focus:border-blue-400"
+                >
+                <input 
+                    id="weight"
+                    type="number" 
+                    placeholder="Weight (Kg)" 
+                    min="0"
+                    class="flex-1 bg-blue-100 border border-gray-300 rounded px-3 py-2 text-xs md:text-sm placeholder-gray-500 focus:outline-none focus:border-blue-400"
+                >
+            </div>
+            
+            <!-- Submit Button -->
+            <div class="flex justify-center">
+                <button id="btn" class="bg-blue-500 hover:bg-blue-600 text-white font-medium px-6 md:px-8 lg:px-10 py-2 md:py-2.5 rounded text-xs md:text-sm transition-colors w-full sm:w-auto">
+                    Submit
+                </button>
+            </div>
+        </div>
+        
+        <!-- Result Section -->
+        <div class="mt-4 md:mt-6 text-center">
+            <h2 class="text-black text-sm md:text-base lg:text-lg mb-2 font-bold">Message</h2>
+            <p class="text-black text-xs md:text-sm">BMI: </p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

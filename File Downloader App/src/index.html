@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="m-0 p-0 font-mono box-border flex justify-center items-center">
+
+  <div class="py-4 px-5 rounded shadow-md space-y-2 bg-gray-100">
+    <p class="text-[30px] font-semibold text-gray-900">FILE DOWNLOADER</p>
+    <p class="text-[16px] text-gray-700">
+      Paste url of image, video, or pdf to download.
+    </p>
+
+    <div class="flex flex-col justify-center items-center gap-3 mt-10">
+      <input type="url" name="url" id="inputField" placeholder="Paste the Url"
+        class="w-full outline-1 outline-gray-500 py-2 px-1.5">
+
+      <button class="bg-gray-900 text-white font-semibold py-2 px-5 w-full rounded-[999px] cursor-pointer" id="button">
+        Download
+      </button>
+    </div>
+  </div>
+
+
+  <script src="index.js"></script>
+</body>
+
+</html>

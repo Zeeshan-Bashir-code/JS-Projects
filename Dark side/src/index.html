@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulb Page</title>
+  <link rel="stylesheet" href="output.css">
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+
+<body class="font-sans">
+
+ <section class="h-screen">
+   <nav class="flex items-center p-2 px-5 justify-between bg-black">
+    <img class="h-14 cursor-pointer" src="/images/logo.jpg" alt="Logo">
+
+    <div class="flex items-center justify-center gap-10 text-white font-semibold text-[14px]">
+      <a href="#" class="hover:text-yellow-400 hover:underline cursor-pointer">Home</a>
+      <a href="#" class="hover:text-yellow-400 hover:underline cursor-pointer">AboutUs</a>
+      <a href="#" class="hover:text-yellow-400 hover:underline cursor-pointer">Gallery</a>
+      <a href="#" class="hover:text-yellow-400 hover:underline cursor-pointer">Services</a>
+      <a href="#" class="hover:text-yellow-400 hover:underline cursor-pointer">Contact</a>
+    </div>
+
+    <div class="flex gap-3 items-center justify-center">
+      <button
+        class=" text-white font-semibold border-2 border-yellow-400 bg-yellow-400 rounded-[999px] hover:bg-transparent hover:border hover:border-white cursor-pointer py-2 px-8">
+        LogIn
+      </button>
+      <button
+        class=" text-white font-semibold border-2 border-yellow-400 bg-yellow-400 rounded-[999px] hover:bg-transparent hover:border hover:border-white cursor-pointer py-2 px-8">
+        SignUp
+      </button>
+    </div>
+  </nav>
+
+  <div class="flex gap-8 bg-black p-8 h-[90vh]">
+
+    <div class="basis-[50%] justify-center items-center flex">
+      <img id="bulb" class="h-72" src="/images/off-bulb.png" alt="Bulb">
+    </div>
+
+    <div class="basis-[50%] flex flex-col justify-center items-start">
+      <p class="text-yellow-400 text-5xl font-extrabold">
+        To enslave<br>
+        Success,<br>
+        One must first act<br>
+        like a slave.
+      </p>
+
+      <button id="button"
+        class="text-white font-semibold text-[16px] border-2 border-yellow-400 bg-yellow-400 py-2 px-8 rounded-[999px] hover:bg-transparent hover:border-2 hover:border-white cursor-pointer mt-6">
+        TurnOn
+      </button>
+    </div>
+
+  </div>
+ </section>
+
+
+  <script>
+
+    let button = document.getElementById("button");
+    let image = document.getElementById("bulb");
+
+    button.addEventListener('click', ()=>{
+
+      if (button.textContent === "Turn On") {
+        image.src = "/images/on-bulb.png";
+        button.textContent = "Turn Off";
+      }
+      else {
+        image.src = "/images/off-bulb.png";
+        button.textContent = "Turn On";
+      }
+    }
+    )
+
+  </script>
+
+</body>
+
+</html>

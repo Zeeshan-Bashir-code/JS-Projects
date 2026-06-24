@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Shopify Auto Importer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="font-sans w-[340px] bg-[#f9fafb] text-[#1a1a2e] m-0 p-0 box-border">
+
+  <div class="bg-[#1a1a2e] text-white px-4 pt-[14px] pb-3">
+    <h2 class="flex items-center uppercase text-[18px] font-bold mb-[2px]">
+      <img src="./images/download.png" alt="" srcset=""> Shopify Auto Importer
+    </h2>
+    <p class="text-[14px] uppercase font-medium text-[#94a3b8]">Extract any store product → Shopify CSV</p>
+  </div>
+
+  <div class="flex gap-2 p-3">
+    <button id="extract"
+      class="flex-1 py-2 px-4 border-none rounded-[999px] text-[14px] font-semibold cursor-pointer transition-all duration-200 flex items-center justify-between gap-[5px] bg-[#1a1a2e] text-white hover:bg-[#2d2d4e]">
+      <span class="text-[16px] font-semibold uppercase"><i class="fa-solid fa-magnifying-glass" style="color: rgb(255, 255, 255);"></i></span> Extract Product
+    </button>
+    <button id="download" disabled
+      class="flex-1 py-[9px] px-[6px] border-none rounded-lg text-[13px] font-semibold cursor-pointer transition-all duration-200 flex items-center justify-center gap-[5px] bg-[#16a34a] text-white hover:bg-[#15803d] disabled:bg-[#d1d5db] disabled:text-[#9ca3af] disabled:cursor-not-allowed">
+      <span class="text-[14px]"><i class="fa-solid fa-download" style="color: rgb(255, 255, 255);"></i></span> Download CSV
+    </button>
+  </div>
+
+  <div id="status"
+    class="hidden mx-3 mb-3 px-3 py-2 rounded-[7px] text-[12px] font-medium
+           [&.info]:bg-[#eff6ff] [&.info]:text-[#1d4ed8] [&.info]:border [&.info]:border-[#bfdbfe]
+           [&.success]:bg-[#f0fdf4] [&.success]:text-[#16a34a] [&.success]:border [&.success]:border-[#bbf7d0]
+           [&.error]:bg-[#fef2f2] [&.error]:text-[#dc2626] [&.error]:border [&.error]:border-[#fecaca]
+           [&.warning]:bg-[#fffbeb] [&.warning]:text-[#d97706] [&.warning]:border [&.warning]:border-[#fde68a]">
+  </div>
+
+  <div id="preview-box" class="hidden mx-3 mb-[10px] bg-white border border-[#e5e7eb] rounded-[9px] overflow-hidden">
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Title</span>
+      <span id="p-title" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Price</span>
+      <span id="p-price" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Compare At</span>
+      <span id="p-compare" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">SKU</span>
+      <span id="p-sku" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Vendor</span>
+      <span id="p-vendor" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Variants</span>
+      <span id="p-variants" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] border-b border-[#f3f4f6] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Images</span>
+      <span id="p-images" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+    <div class="flex items-start px-3 py-[7px] text-[12px] gap-2">
+      <span class="font-semibold text-[#6b7280] min-w-[80px] shrink-0">Description</span>
+      <span id="p-desc" class="text-[#111827] break-all leading-[1.4]">—</span>
+    </div>
+
+  </div>
+
+  <pre id="output"
+    class="hidden mx-3 mb-3 bg-[#1e1e2e] text-[#a6e3a1] p-[10px] rounded-lg max-h-[140px] overflow-auto text-[10.5px] leading-[1.5]">
+  </pre>
+
+  <script src="utils/csvGenerator.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

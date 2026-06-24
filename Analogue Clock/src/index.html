@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+</head>
+
+<body class="m-0 p-0 font-sans box-border bg-gray-300">
+
+  <section class="flex flex-col items-center h-screen w-full p-6">
+
+    <div class="w-full text-center">
+      <p class="font-medium text-gray-500 text-[40px] uppercase my-4">Analogue Clock</p>
+    </div>
+
+    <main class="w-full max-w-sm p-5">
+      <div class="mx-auto rounded-full bg-gray-200 p-8 shadow-lg shadow-gray-500 ring-1 ring-gray-400">
+
+        <div id="clock" class="relative bg-gray-200 rounded-full ring-1 ring-gray-400 aspect-square w-full p-6">
+
+          <div id="ticks" aria-hidden="true"></div>
+
+          <!-- Hour hand -->
+          <div id="hour" class="hand absolute left-1/2 top-1/2 w-1.5 h-[25%] bg-black rounded-full"
+               style="transform: translate(-50%, -100%) rotate(0deg);"></div>
+
+          <!-- Minute hand -->
+          <div id="minute" class="hand absolute left-1/2 top-1/2 w-1.5 h-[36%] bg-red-600 rounded-full"
+               style="transform: translate(-50%, -100%) rotate(0deg);"></div>
+
+          <!-- Second hand (1px width → no dots) -->
+          <div id="second" class="hand absolute left-1/2 top-1/2 w-1 h-[42%] bg-blue-500 rounded-full"
+               style="transform: translate(-50%, -100%) rotate(0deg);"></div>
+
+          <!-- Center pin -->
+          <div class="absolute left-1/2 top-1/2 w-4 h-4 rounded-full bg-blue-500 transform -translate-x-1/2 -translate-y-1/2 z-10"></div>
+
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>

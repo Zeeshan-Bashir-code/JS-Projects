@@ -1,0 +1,210 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-white">
+
+  <div class="flex">
+    <!-- Sidebar -->
+    <div id="sidebar" class="w-[20%] min-h-screen bg-gray-800 text-white p-4 space-y-6">
+
+      <!-- Nav background Color -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Navbackground Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-gray-300 rounded-sm cursor-pointer" onclick="changeNavBackground('bg-gray-300')"></div>
+          <div class="w-4 h-4 bg-green-300 rounded-sm cursor-pointer" onclick="changeNavBackground('bg-green-300')"></div>
+          <div class="w-4 h-4 bg-blue-300 rounded-sm cursor-pointer" onclick="changeNavBackground('bg-blue-300')"></div>
+          <div class="w-4 h-4 bg-purple-300 rounded-sm cursor-pointer" onclick="changeNavBackground('bg-purple-300')">
+          </div>
+        </div>
+      </div>
+
+      <!-- Button text Color -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Button-Text Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-gray-700 rounded-sm cursor-pointer" onclick="changeButtonTextColor('text-gray-700')">
+          </div>
+          <div class="w-4 h-4 bg-green-700 rounded-sm cursor-pointer" onclick="changeButtonTextColor('text-green-700')">
+          </div>
+          <div class="w-4 h-4 bg-blue-700 rounded-sm cursor-pointer" onclick="changeButtonTextColor('text-blue-700')">
+          </div>
+          <div class="w-4 h-4 bg-purple-700 rounded-sm cursor-pointer"
+            onclick="changeButtonTextColor('text-purple-700')"></div>
+        </div>
+      </div>
+
+      <!-- Nav button background -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Nav-Button Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-gray-400 rounded-sm cursor-pointer" onclick="changeButtonColor('bg-gray-400')"></div>
+          <div class="w-4 h-4 bg-green-400 rounded-sm cursor-pointer" onclick="changeButtonColor('bg-green-400')"></div>
+          <div class="w-4 h-4 bg-blue-400 rounded-sm cursor-pointer" onclick="changeButtonColor('bg-blue-400')"></div>
+          <div class="w-4 h-4 bg-purple-400 rounded-sm cursor-pointer" onclick="changeButtonColor('bg-purple-400')">
+          </div>
+        </div>
+      </div>
+
+      <!-- Nav button border -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Nav-Button Border Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-gray-700 rounded-sm cursor-pointer" onclick="changeButtonBorder('border-gray-700')">
+          </div>
+          <div class="w-4 h-4 bg-green-700 rounded-sm cursor-pointer" onclick="changeButtonBorder('border-green-700')">
+          </div>
+          <div class="w-4 h-4 bg-blue-700 rounded-sm cursor-pointer" onclick="changeButtonBorder('border-blue-700')">
+          </div>
+          <div class="w-4 h-4 bg-purple-700 rounded-sm cursor-pointer"
+            onclick="changeButtonBorder('border-purple-700')"></div>
+        </div>
+      </div>
+
+      <!-- Section background -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Section background Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-white rounded-sm cursor-pointer border border-gray-300"
+            onclick="changeSectionBackground('bg-white')"></div>
+          <div class="w-4 h-4 bg-gray-100 rounded-sm cursor-pointer" onclick="changeSectionBackground('bg-gray-100')">
+          </div>
+          <div class="w-4 h-4 bg-blue-100 rounded-sm cursor-pointer" onclick="changeSectionBackground('bg-blue-100')">
+          </div>
+          <div class="w-4 h-4 bg-purple-100 rounded-sm cursor-pointer"
+            onclick="changeSectionBackground('bg-purple-100')"></div>
+        </div>
+      </div>
+
+      <!-- Main heading color -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Section Main Heading Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-gray-700 rounded-sm cursor-pointer" onclick="changeMainHeadingColor('text-gray-700')">
+          </div>
+          <div class="w-4 h-4 bg-black rounded-sm cursor-pointer" onclick="changeMainHeadingColor('text-black')"></div>
+          <div class="w-4 h-4 bg-blue-700 rounded-sm cursor-pointer" onclick="changeMainHeadingColor('text-blue-700')">
+          </div>
+          <div class="w-4 h-4 bg-purple-700 rounded-sm cursor-pointer"
+            onclick="changeMainHeadingColor('text-purple-700')"></div>
+        </div>
+      </div>
+
+      <!-- Sub heading color -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Section Sub-Heading Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-gray-500 rounded-sm cursor-pointer" onclick="changeSubHeadingColor('text-gray-500')">
+          </div>
+          <div class="w-4 h-4 bg-black rounded-sm cursor-pointer" onclick="changeSubHeadingColor('text-black')"></div>
+          <div class="w-4 h-4 bg-blue-500 rounded-sm cursor-pointer" onclick="changeSubHeadingColor('text-blue-500')">
+          </div>
+          <div class="w-4 h-4 bg-purple-500 rounded-sm cursor-pointer"
+            onclick="changeSubHeadingColor('text-purple-500')"></div>
+        </div>
+      </div>
+
+      <!-- Section text color -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change Section Text Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-black rounded-sm cursor-pointer" onclick="changeSectionTextColor('text-black')"></div>
+          <div class="w-4 h-4 bg-white rounded-sm cursor-pointer border border-gray-300"
+            onclick="changeSectionTextColor('text-white')"></div>
+          <div class="w-4 h-4 bg-gray-400 rounded-sm cursor-pointer" onclick="changeSectionTextColor('text-gray-400')">
+          </div>
+          <div class="w-4 h-4 bg-blue-800 rounded-sm cursor-pointer" onclick="changeSectionTextColor('text-blue-800')">
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar background -->
+      <div>
+        <h3 class="text-sm font-semibold mb-2 border-b border-red-600 pb-1">Change SideBar Background Color</h3>
+        <div class="flex gap-2 mt-2">
+          <div class="w-4 h-4 bg-amber-800 rounded-sm cursor-pointer" onclick="changeSidebarBackground('bg-amber-800')">
+          </div>
+          <div class="w-4 h-4 bg-amber-300 rounded-sm cursor-pointer" onclick="changeSidebarBackground('bg-amber-300')">
+          </div>
+          <div class="w-4 h-4 bg-gray-900 rounded-sm cursor-pointer" onclick="changeSidebarBackground('bg-gray-900')">
+          </div>
+          <div class="w-4 h-4 bg-purple-900 rounded-sm cursor-pointer"
+            onclick="changeSidebarBackground('bg-purple-900')"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Area -->
+
+    <div class="flex-1">
+
+      <div id="navBackground" class="bg-purple-300 py-3">
+        <div class="container mx-auto px-4">
+          <nav class="flex items-center gap-2">
+            <a href="#"
+              class="nav-button px-6 py-4 text-white font-semibold text-center border-2 bg-purple-400 transition-colors flex-1 max-w-xs">
+              Home
+            </a>
+            <a href="#"
+              class="nav-button px-6 py-4 text-white font-semibold text-center border-2 bg-purple-400 transition-colors flex-1 max-w-xs">
+              About
+            </a>
+            <a href="#"
+              class="nav-button px-6 py-4 text-white font-semibold text-center border-2 bg-purple-400 transition-colors flex-1 max-w-xs">
+              Services
+            </a>
+            <a href="#"
+              class="nav-button px-6 py-4 text-white font-semibold text-center border-2 bg-purple-400 transition-colors flex-1 max-w-xs">
+              Contact
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Section -->
+      <div id="sectionBackground" class="w-full bg-gray-100 p-5 space-y-5">
+        <h1 id="mainHeading" class="font-bold text-[30px] text-black">
+          Shopify – Build, Grow, and Scale Your Online Store
+        </h1>
+
+        <h3 class="subHeading font-semibold text-[20px] text-gray-700">
+          Everything You Need to Start Selling Online
+        </h3>
+        <p class="sectionText text-[14px] text-gray-600">
+          Shopify is a powerful eCommerce platform that helps individuals and businesses create professional online
+          stores without technical complexity. From product management to secure payments, Shopify provides all the
+          essential tools to launch and grow your brand online.
+        </p>
+
+        <h3 class="subHeading font-semibold text-[20px] text-gray-700">
+          Why Choose Shopify?
+        </h3>
+        <p class="sectionText text-[14px] text-gray-600">
+          Shopify offers a user-friendly interface, customizable themes, and reliable hosting—all in one place. Whether
+          you're selling physical products, digital downloads, or services, Shopify makes it easy to manage inventory,
+          track orders, and connect with customers across multiple sales channels like websites, social media, and
+          marketplaces.
+        </p>
+
+        <h3 class="subHeading font-semibold text-[20px] text-gray-700">
+          Grow Your Business with Confidence
+        </h3>
+        <p class="sectionText text-[14px] text-gray-600">
+          With built-in SEO features, marketing tools, and detailed analytics, Shopify helps you reach more customers
+          and make data-driven decisions. Its secure payment gateways and scalable infrastructure ensure your store runs
+          smoothly as your business grows.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

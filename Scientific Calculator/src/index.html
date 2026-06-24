@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="./output.css" rel="stylesheet" />
+</head>
+
+<body class="m-0 p-0 font-sans">
+  <div class="w-full h-screen flex justify-center items-center">
+    <div class="bg-black p-4 rounded-xl">
+      <h2 class="text-white font-bold text-base">CASIO</h2>
+
+      <form action="#" class="mt-2">
+        <!-- display -->
+        <div id="display" class="bg-white h-16 rounded-md mb-3 px-3 flex items-center overflow-x-auto justify-end text-[18px] font-bold"></div>
+
+        <div class="space-y-1">
+          <!-- row 1 -->
+          <div class="space-x-1">
+            <input type="button" value="AC" onclick="display.innerText=''"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="DC" onclick="display.innerText = display.innerText.toString().slice(0,-1)"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="." onclick="display.innerText +='.'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="/" onclick="display.innerText +='/'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+          </div>
+
+          <!-- row 2 -->
+          <div class="space-x-1">
+            <input type="button" value="7" onclick="display.innerText +='7'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="8" onclick="display.innerText +='8'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="9" onclick="display.innerText +='9'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="*" onclick="display.innerText +='*'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+          </div>
+
+          <!-- row 3 -->
+          <div class="space-x-1">
+            <input type="button" value="4" onclick="display.innerText +='4'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="5" onclick="display.innerText +='5'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="6" onclick="display.innerText +='6'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="-" onclick="display.innerText +='-'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+          </div>
+
+          <!-- row 4-->
+          <div class="relative flex space-x-2">
+            <input type="button" value="1" onclick="display.innerText +='1'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="2" onclick="display.innerText +='2'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="3" onclick="display.innerText +='3'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="+" onclick="display.innerText +='+'"
+              class="w-14 h-28 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer absolute right-0 top-1" />
+          </div>
+
+          <!-- last row-->
+          <div class="flex space-x-2">
+            <input type="button" value="00" onclick="display.innerText +='00'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="0" onclick="display.innerText +='0'"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+            <input type="button" value="=" onclick="display.innerText = eval(display.innerText)"
+              class="w-14 h-14 rounded-lg outline-none border-0 bg-neutral-700 text-xl text-white cursor-pointer" />
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const display = document.getElementById("display");
+  </script>
+</body>
+
+</html>

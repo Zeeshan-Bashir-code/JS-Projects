@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="m-0 p-0 font-mono box-border">
+  <nav class="relative z-20 flex items-center justify-between px-5 py-4 md:py-2 bg-gray-100">
+    <h1 class="text-[25px] font-extrabold md:text-[30px] md:font-bold">
+      CODING ADDICT
+    </h1>
+
+    <ul class="hidden md:flex items-center gap-8 text-[14px] font-bold">
+      <li class="cursor-pointer">Home</li>
+      <li class="cursor-pointer">About</li>
+      <li class="cursor-pointer">Project</li>
+      <li class="cursor-pointer">Contact</li>
+    </ul>
+
+    <ul class="hidden md:flex items-center gap-3">
+      <li class="bg-black w-7 h-7 rounded-full flex items-center justify-center cursor-pointer">
+        <i class="fa-brands fa-linkedin-in text-white"></i>
+      </li>
+      <li><i class="fa-brands fa-github text-2xl cursor-pointer"></i></li>
+      <li><i class="fa-brands fa-facebook text-2xl cursor-pointer"></i></li>
+    </ul>
+
+    <div class="md:hidden cursor-pointer" id="openBtn">
+      <i class="fa-solid fa-bars text-2xl"></i>
+    </div>
+  </nav>
+
+  <div id="overlay" class="fixed inset-0 bg-black/40 z-30 hidden">
+
+    <div class="w-[70%] h-full bg-gray-100 p-4">
+      <div class="flex items-center justify-between">
+        <h1 class="text-[25px] font-extrabold">CODING ADDICT</h1>
+        <i class="fa-solid fa-xmark text-2xl cursor-pointer" id="closeBtn"></i>
+      </div>
+
+      <ul class="mt-6 flex flex-col gap-5 text-[16px] font-bold">
+        <li class="cursor-pointer">Home</li>
+        <li class="cursor-pointer">About</li>
+        <li class="cursor-pointer">Project</li>
+        <li class="cursor-pointer">Contact</li>
+      </ul>
+
+      <ul class="flex gap-3 mt-10">
+        <li class="bg-black w-7 h-7 rounded-full flex items-center justify-center cursor-pointer">
+          <i class="fa-brands fa-linkedin-in text-white"></i>
+        </li>
+        <li><i class="fa-brands fa-github text-2xl cursor-pointer"></i></li>
+        <li><i class="fa-brands fa-facebook text-2xl cursor-pointer"></i></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="relative h-[80vh] w-full bg-[url('/images/background-img.PNG')] bg-center bg-cover bg-no-repeat">
+
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <div class="h-full w-full z-10 absolute to-0% left-0 justify-center items-center hidden" id="modal">
+      <div class="bg-white p-3 w-100 h-auto">
+        <div class="flex justify-end items-center">
+          <i class="fa-solid fa-xmark text-2xl cursor-pointer" id="modalcloseBtn"></i>
+        </div>
+        <p class="font-medium text-[14px]">
+          <span class="font-bold text-[30px]"> CODING ADDICT</span> is a passionate developer brand creating clean, responsive, and interactive web experiences. We turn ideas into functional digital products, combining creativity, modern technologies, and continuous learning to craft exceptional websites.
+        </p>
+      </div>
+    </div>
+
+
+
+    <button id="modalBtn" class="absolute bottom-10 left-10 z-10 border-2 border-white px-8 py-2 font-bold text-white
+           hover:bg-white hover:text-black transition cursor-pointer">
+      LEARN MORE
+    </button>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

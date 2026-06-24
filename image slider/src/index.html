@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+  <div class="relative w-full overflow-hidden">
+
+    <div id="slider" class="flex transition-transform duration-500">
+      <img src="/images/slider-img1.webp" class="w-full " alt="Image 1">
+      <img src="/images/slider-img2.webp" class="w-full " alt="Image 2">
+      <img src="/images/slider-img3.webp" class="w-full " alt="Image 3">
+      <img src="/images/slider-img4.webp" class="w-full " alt="Image 4">
+    </div>
+
+    <button id="prev"
+      class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 text-white h-10 w-10 rounded-full cursor-pointer flex justify-center items-center"><i
+        class="fa-solid fa-angle-left"></i></button>
+
+    <button id="next"
+      class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 text-white h-10 w-10 rounded-full cursor-pointer flex justify-center items-center"><i
+        class="fa-solid fa-chevron-right"></i></button>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

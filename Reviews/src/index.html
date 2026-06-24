@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-[#f3f7fb] flex items-center justify-center">
+
+  <div class="flex flex-col justify-center items-center gap-3">
+
+    <div class="w-full max-w-xl px-4 flex">
+
+      <!-- Card 1 -->
+      <div class="card bg-white rounded-xl shadow-md px-8 pt-12 pb-8 relative">
+        <!-- Avatar circle -->
+        <div class="absolute -top-12 left-1/2 -translate-x-1/2">
+          <div class="relative w-24 h-24 rounded-full ring-4 ring-sky-400 overflow-hidden">
+            <img id="avatar" src="https://via.placeholder.com/150" alt="User avatar"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="mt-10 text-center">
+          <p id="name" class="font-semibold text-slate-900">Peter Jones</p>
+          <p id="job" class="text-xs uppercase tracking-[0.15em] text-sky-500 mb-4">
+            Intern
+          </p>
+          <p id="text" class="text-sm text-slate-600">
+            Sriracha literally flexitarian irony, vape marfa unicorn. Dummy review content goes here to look like a real
+            testimonial.
+          </p>
+        </div>
+
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card bg-white rounded-xl shadow-md px-8 pt-12 pb-8 relative hidden">
+        <!-- Avatar circle -->
+        <div class="absolute -top-12 left-1/2 -translate-x-1/2">
+          <div class="relative w-24 h-24 rounded-full ring-4 ring-emerald-400 overflow-hidden">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" alt="User avatar"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="mt-10 text-center">
+          <p class="font-semibold text-slate-900">Sarah Lee</p>
+          <p class="text-xs uppercase tracking-[0.15em] text-emerald-500 mb-4">
+            Product Designer
+          </p>
+          <p class="text-sm text-slate-600">
+            Everyday tasks feel easier and more organized now. The clean UI and thoughtful details really help me stay
+            focused on what matters most.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card bg-white rounded-xl shadow-md px-8 pt-12 pb-8 relative hidden">
+        <!-- Avatar circle -->
+        <div class="absolute -top-12 left-1/2 -translate-x-1/2">
+          <div class="relative w-24 h-24 rounded-full ring-4 ring-purple-400 overflow-hidden">
+            <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg" alt="User avatar"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="mt-10 text-center">
+          <p class="font-semibold text-slate-900">Michael Chen</p>
+          <p class="text-xs uppercase tracking-[0.15em] text-purple-500 mb-4">
+            Frontend Developer
+          </p>
+          <p class="text-sm text-slate-600">
+            The component library saved me hours of styling work. Dropping these cards into my project makes the whole
+            layout feel polished and professional.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- arrows -->
+    <div class="mt-6 flex items-center justify-center space-x-5">
+      <button id="prevBtn"
+        class="w-8 h-8 rounded-full border border-sky-300 text-sky-500 flex items-center justify-center hover:bg-sky-50 text-lg cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+        </svg>
+      </button>
+      <button id="nextBtn"
+        class="w-8 h-8 rounded-full border border-sky-300 text-sky-500 flex items-center justify-center hover:bg-sky-50 text-lg cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+
+</body>
+
+</html>

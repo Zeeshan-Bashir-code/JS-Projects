@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Shopify Auto Importer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app">
+  <div class="header">
+    <h2>Shopify Auto Importer</h2>
+    <p>Fast scraper locked to one tab</p>
+  </div>
+
+  <div class="actions">
+    <button id="extract" class="btn btn-dark">Extract Product</button>
+    <button id="scrape-store" class="btn btn-primary">Scrape All Products</button>
+    <button id="stop-scrape" class="btn btn-warn">Stop</button>
+    <button id="download" class="btn btn-success" disabled>Download CSV</button>
+  </div>
+
+  <div id="status" class="status hidden"></div>
+
+  <div id="preview-box" class="preview hidden">
+    <div class="row"><span>Title</span><span id="p-title">—</span></div>
+    <div class="row"><span>Price</span><span id="p-price">—</span></div>
+    <div class="row"><span>Compare At</span><span id="p-compare">—</span></div>
+    <div class="row"><span>SKU</span><span id="p-sku">—</span></div>
+    <div class="row"><span>Vendor</span><span id="p-vendor">—</span></div>
+    <div class="row"><span>Variants</span><span id="p-variants">—</span></div>
+    <div class="row"><span>Images</span><span id="p-images">—</span></div>
+    <div class="row"><span>Description</span><span id="p-desc">—</span></div>
+  </div>
+
+  <pre id="output" class="output hidden"></pre>
+
+  <script src="utils/csvGenerator.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

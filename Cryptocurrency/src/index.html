@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="font-sans m-0 p-0 box-border">
+
+  <div class="w-full min-h-screen text-white bg-center bg-cover bg-[url('./images/background.png')]">
+
+    <nav class="flex items-center w-full py-5 px-8 justify-between">
+      <img src="./images/logo.png" alt="Logo" class="w-13 h-13 cursor-pointer" />
+
+      <ul class="flex items-center justify-center uppercase gap-12 font-semibold">
+        <li class="">
+          <a href="#" class="no-underline text-[#f5f5f5]">Market</a>
+        </li>
+        <li class="">
+          <a href="#" class="no-underline text-[#f5f5f5]">Features</a>
+        </li>
+        <li class="">
+          <a href="#" class="no-underline text-[#f5f5f5]">White Papers</a>
+        </li>
+        <li class="">
+          <a href="#" class="no-underline text-[#f5f5f5]">About Us</a>
+        </li>
+      </ul>
+
+      <button
+        class="cursor-pointer text-[#f5f5f5] bg-orange-400 px-10 py-2 rounded-full text-[18px] font-medium border-2 border-orange-400 hover:bg-transparent hover:text-orange-400 shadow-md backdrop-blur-md">
+        EN
+      </button>
+
+    </nav>
+
+    <div class="flex md:flex-row items-center justify-center gap-8 mt-14 px-8">
+      <div class="basis-[50%]">
+
+        <h1 class="text-[88px] mb-[15px] leading-none">
+          BUY & <br />
+          SELL <span class="text-orange-400">Crypto</span>
+        </h1>
+
+        <p class="text-[20px] leading-[22px]">
+          World's biggest Cryptocurrency exchange available on web <br />
+          as well as mobile phone.
+        </p>
+
+        <a href="#"
+          class="inline-block mt-10 bg-orange-400 text-[#f5f5f5] no-underline px-10 py-3 rounded-full font-bold border-2 border-orange-400 hover:bg-transparent hover:text-orange-400 shadow-md backdrop-blur-md">
+          EXPLORE MORE
+        </a>
+      </div>
+      <div class="basis-[50%]">
+
+      </div>
+    </div>
+
+    <div class="flex items-center justify-end mt-6 gap-6 px-8">
+
+      <div class="flex items-center justify-center gap-3 text-[15px] text-orange-400 border border-[#f5f5f5]
+                 py-5 px-8 rounded-[8px] cursor-pointer">
+        <img src="./images/bitcoin.png" alt="Bitcoin" class="w-10" />
+        <div class="flex items-center justify-center gap-1">
+          <span class="text-[#f5f5f5] font-semibold text-[20px]" id="bitcoinPrice"></span>
+          <p>Bitcoin</p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 text-[15px] text-orange-400 border border-[#f5f5f5]
+                 py-5 px-8 rounded-[8px] cursor-pointer">
+        <img src="./images/ethereum.png" alt="Ethereum" class="w-10" />
+        <div class="flex justify-center items-center gap-1">
+          <span class="text-[#f5f5f5] font-semibold text-[20px]" id="ethereumPrice"></span>
+          <p>Ethereum</p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 text-[15px] text-orange-400 border border-[#f5f5f5]
+                 py-5 px-8 rounded-[8px] cursor-pointer">
+        <img src="./images/dogecoin.png" alt="Dogecoin" class="w-10" />
+        <div class="flex items-center justify-center gap-1">
+          <span class="text-[#f5f5f5] font-semibold text-[20px]" id="dogecoinPrice"></span>
+          <p>Dogecoin</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

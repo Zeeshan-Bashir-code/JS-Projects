@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    padding: 10px;
+    min-height: 100vh;
+}
+
+.todo-app {
+    max-width: 540px;
+    background: #f3f3f3;
+    margin: 100px auto;
+    padding: 40px 30px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.todo-app h2 {
+    font-size: 40px;
+    color: black;
+}
+
+.row {
+    display: flex;
+    background: white;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin: 20px 0 25px;
+    border: 1px solid black;
+}
+
+.row input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+}
+
+.row button {
+    border: none;
+    padding: 16px 50px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding:8px 12px;
+    cursor: pointer;
+    background: white;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+ul li.checked {
+    text-decoration: line-through;
+    color: gray;
+}
+
+
+ul li span {
+    float: right;
+    font-size: 30px;
+    color: red;
+    cursor: pointer;
+}
+
+ul li span:hover {
+    color: darkred;
+}

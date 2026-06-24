@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.faqIcon {
+  transition: transform 0.3s ease;
+}
+
+.rotateIcon {
+  transform: rotate(180deg);
+}

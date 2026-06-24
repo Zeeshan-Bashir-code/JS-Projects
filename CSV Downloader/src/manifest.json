@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Universal Shopify Auto Importer",
+  "version": "2.0",
+  "description": "Extract product data from any store and export Shopify-ready CSV.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

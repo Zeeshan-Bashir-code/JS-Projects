@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <!-- Tailwind output -->
+    <link href="./output.css" rel="stylesheet" />
+</head>
+
+<body class="m-0 p-0 font-mono box-border bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <div class="max-w-105 w-full border border-black text-black rounded-[20px] p-7 text-center bg-white">
+
+        <!-- Search Section -->
+        <div class="w-full flex items-center justify-between">
+            <input type="text" placeholder="Enter city name" spellcheck="false"
+                class="border border-black outline-none bg-[#ebfffc] text-[#555] px-5 py-2 h-14 rounded-[30px] flex-1 mr-4 text-lg" />
+
+            <button
+                class="border border-black outline-none bg-[#ebfffc] rounded-full w-14 h-14 cursor-pointer">
+                <img src="/src/images/search-icon.png" alt="search" class="w-7 mx-auto" />
+            </button>
+        </div>
+
+        <!-- Weather Section -->
+        <div class="weather flex flex-col justify-center items-center mt-7 gap-3">
+
+            <!-- Weather Images -->
+            <div class="flex flex-col items-center gap-3">
+                <img src="/src/images/clouds.png" class="w-25" id="clouds-img" />
+                <img src="/src/images/cloudy.png" class="w-25 hidden" id="cloudy-img" />
+                <img src="/src/images/rainy-day.png" class="w-25 hidden" id="rainy-img" />
+                <img src="/src/images/sun.png" class="w-25 hidden" id="sun-img" />
+                <img src="/src/images/sunset.png" class="w-25 hidden" id="sunset-img" />
+
+                <h1 class="text-[80px] font-medium" id="temperature">--°C</h1>
+                <h2 class="text-[45px] font-normal" id="location">City</h2>
+            </div>
+
+            <!-- Details Section -->
+            <div class="flex items-center justify-between gap-10 mt-4">
+
+                <!-- Humidity -->
+                <div class="flex gap-3">
+                    <img src="/src/images/humidity.png" class="w-10" />
+                    <div>
+                        <p class="text-[28px]" id="humidity-percent">--%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+
+                <!-- Wind -->
+                <div class="flex gap-3">
+                    <img src="/src/images/wind.png" class="w-10" />
+                    <div>
+                        <p class="text-[28px]" id="wind-speed">--km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
